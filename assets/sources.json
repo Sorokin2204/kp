@@ -1,0 +1,85 @@
+{
+  "figma": {
+    "fileKey": "I0NIEIymkDvfSkFwkPV3bB",
+    "slides": [
+      {
+        "id": "0:476",
+        "name": "Slide 16:9 - 20"
+      },
+      {
+        "id": "0:882",
+        "name": "Slide 16:9 - 21"
+      },
+      {
+        "id": "5:11",
+        "name": "Slide 16:9 - 31"
+      },
+      {
+        "id": "0:1372",
+        "name": "Slide 16:9 - 22"
+      },
+      {
+        "id": "0:1850",
+        "name": "Slide 16:9 - 23"
+      },
+      {
+        "id": "0:2346",
+        "name": "Slide 16:9 - 24"
+      },
+      {
+        "id": "0:2803",
+        "name": "Slide 16:9 - 25"
+      },
+      {
+        "id": "0:3229",
+        "name": "Slide 16:9 - 26"
+      },
+      {
+        "id": "0:3651",
+        "name": "Slide 16:9 - 27"
+      },
+      {
+        "id": "0:4072",
+        "name": "Slide 16:9 - 28"
+      },
+      {
+        "id": "0:4500",
+        "name": "Slide 16:9 - 29"
+      },
+      {
+        "id": "6:488",
+        "name": "Slide 16:9 - 30"
+      }
+    ]
+  },
+  "assets": {
+    "logo.svg": "0:3215",
+    "logo-icon.png": "0:3218",
+    "heading-mark.svg": "0:3198",
+    "cover-keystroy.png": "2:2",
+    "cover-house.png": "2:3",
+    "reference-premium.png": "6:492",
+    "reference-build.png": "6:493",
+    "journey-number-top.svg": "27:256",
+    "journey-number-bottom.svg": "27:286",
+    "journey-path.svg": "27:306"
+  },
+  "fonts": "Comfortaa (400, 600, 700), Poppins (400), Google Fonts",
+  "team": {
+    "daniil-sorokin.jpg": "Фотография Даниила Сорокина, предоставлена пользователем",
+    "ivan-prokhorov.jpg": "Фотография Ивана Прохорова, предоставлена пользователем",
+    "copyReference": "https://photostudio12.tilda.ws/page89977536.html",
+    "daniil-contact.jpg": "Новая фотография Даниила, предоставлена пользователем: IMG_1863 2.jpeg",
+    "contactLayoutReference": "https://photostudio12.tilda.ws/page89977536.html"
+  },
+  "references": {
+    "reference-vevanta.png": {
+      "source": "Скриншот предоставлен пользователем",
+      "url": "https://vevanta.estate/projects"
+    },
+    "reference-goodwood.png": {
+      "source": "Скриншот предоставлен пользователем",
+      "url": "https://www.gwd.ru/"
+    }
+  }
+}
