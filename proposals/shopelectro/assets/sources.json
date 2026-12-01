@@ -1,0 +1,17 @@
+{
+  "source": "Оформление и фотографии исполнителей из исходного КП Sorokin.dev.",
+  "team": {
+    "daniil-sorokin.jpg": "Фотография Даниила Сорокина, предоставлена пользователем",
+    "ivan-prokhorov.jpg": "Фотография Ивана Прохорова, предоставлена пользователем",
+    "copyReference": "https://photostudio12.tilda.ws/page89977536.html",
+    "daniil-contact.jpg": "Новая фотография Даниила, предоставлена пользователем: IMG_1863 2.jpeg",
+    "contactLayoutReference": "https://photostudio12.tilda.ws/page89977536.html"
+  },
+  "fonts": "Comfortaa и Poppins — SIL Open Font License; лицензии в assets/fonts/.",
+  "shopelectro": {
+    "shopelectro-logo.png": "Логотип предоставлен пользователем: Downloads/logo.fb8ec83a8ceb.png.",
+    "shopelectro-home.png": "Снимок текущей главной https://www.shopelectro.ru/, 2026-12-01; соответствует приложенному пользователем экрану.",
+    "shopelectro-product.png": "Снимок карточки https://www.shopelectro.ru/catalog/products/1494/, 2026-12-01; соответствует приложенному пользователем экрану.",
+    "note": "Изображения показывают действующий сайт, не являются новым дизайн-макетом."
+  }
+}

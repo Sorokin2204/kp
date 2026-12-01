@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="460" viewBox="0 0 760 460">
+  <rect width="760" height="460" rx="28" fill="#eeeae6"/>
+  <text x="48" y="90" font-family="Arial,sans-serif" font-size="32" fill="#242426">Дизайн под вашу задачу</text>
+  <path d="M50 126h402" stroke="#bbb4b1" stroke-width="10" stroke-linecap="round"/>
+  <g fill="#d8d1ce"><rect x="48" y="176" width="204" height="170" rx="18"/><rect x="278" y="176" width="204" height="170" rx="18"/><rect x="508" y="176" width="204" height="170" rx="18"/></g>
+  <circle cx="150" cy="261" r="36" fill="#c70e1a"/>
+  <rect x="347" y="228" width="66" height="66" rx="12" fill="#c70e1a"/>
+  <path d="m610 225 40 70h-80z" fill="#c70e1a"/>
+  <path d="M52 389h130m100 0h130m100 0h130" stroke="#99908d" stroke-width="10" stroke-linecap="round"/>
+</svg>

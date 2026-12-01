@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="760" viewBox="0 0 1200 760">
+  <rect width="1200" height="760" rx="32" fill="#252528"/>
+  <rect x="1" y="1" width="1198" height="758" rx="31" fill="none" stroke="#505055" stroke-width="2"/>
+  <circle cx="38" cy="32" r="6" fill="#c70e1a"/><circle cx="60" cy="32" r="6" fill="#666"/><circle cx="82" cy="32" r="6" fill="#666"/>
+  <path d="M0 64h1200" stroke="#444449"/>
+  <rect x="64" y="104" width="126" height="16" rx="8" fill="#aaa"/>
+  <path d="M780 112h72m44 0h72m44 0h72" stroke="#777" stroke-width="10" stroke-linecap="round"/>
+  <text x="64" y="270" font-family="Arial,sans-serif" font-size="56" fill="#fff">Ваш следующий</text>
+  <text x="64" y="342" font-family="Arial,sans-serif" font-size="56" fill="#fff">проект</text>
+  <path d="M68 394h340m-340 28h260" stroke="#777" stroke-width="12" stroke-linecap="round"/>
+  <rect x="64" y="474" width="212" height="56" rx="14" fill="#c70e1a"/>
+  <rect x="650" y="184" width="480" height="390" rx="24" fill="#343439"/>
+  <circle cx="890" cy="379" r="116" fill="none" stroke="#c70e1a" stroke-width="2"/>
+  <circle cx="890" cy="379" r="72" fill="#c70e1a"/>
+  <path d="m861 379 20 20 39-40" fill="none" stroke="#fff" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+  <g fill="#343439"><rect x="64" y="630" width="332" height="72" rx="14"/><rect x="434" y="630" width="332" height="72" rx="14"/><rect x="804" y="630" width="332" height="72" rx="14"/></g>
+</svg>

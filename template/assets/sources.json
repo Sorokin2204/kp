@@ -1,0 +1,13 @@
+{
+  "source": "Оформление и фотографии исполнителей из исходного КП Sorokin.dev.",
+  "team": {
+    "daniil-sorokin.jpg": "Фотография Даниила Сорокина, предоставлена пользователем",
+    "ivan-prokhorov.jpg": "Фотография Ивана Прохорова, предоставлена пользователем",
+    "copyReference": "https://photostudio12.tilda.ws/page89977536.html",
+    "daniil-contact.jpg": "Новая фотография Даниила, предоставлена пользователем: IMG_1863 2.jpeg",
+    "contactLayoutReference": "https://photostudio12.tilda.ws/page89977536.html"
+  },
+  "fonts": "Comfortaa и Poppins — SIL Open Font License; лицензии в assets/fonts/.",
+  "template-desktop.svg": "Нейтральная схема сайта, создана для шаблона КП.",
+  "template-detail.svg": "Нейтральная схема блока, создана для шаблона КП."
+}
